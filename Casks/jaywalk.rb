@@ -1,6 +1,6 @@
 cask "jaywalk" do
-  version "2026.12.2"
-  sha256 "8c03232fe5b072c3e9af39ad0ced88546b7a004034632f0e93f506c49dbf6d2b"
+  version "2026.12.3"
+  sha256 "35ec35867cab060505764e03447d4713c035b0ada860158cd9bddcb0d4037778"
 
   url "https://github.com/sorahn/jaywalk/releases/download/v#{version}/Jaywalk-#{version}-macos-arm64.dmg"
   name "Jaywalk"
